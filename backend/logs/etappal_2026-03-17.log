@@ -1,0 +1,24 @@
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:58 — ============================================================
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:59 —   e-Tappal Assist API v1.0.0
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:60 —   LLM Provider : azure_openai
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:61 —   LLM Model    : gpt-5.2-chat
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:62 —   LLM Base URL : http://localhost:11434
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:63 —   Tesseract    : C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:64 —   OCR Languages: guj+eng
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:65 —   Debug Mode   : False
+2026-03-17 20:35:16 | INFO     | app.main:lifespan:66 — ============================================================
+2026-03-17 20:35:16 | INFO     | app.services.llm:build_model:29 — Initializing LLM provider: azure_openai | model: gpt-5.2-chat
+2026-03-17 20:35:17 | WARNING  | app.main:lifespan:74 — LLM init check failed (will retry on first request): AZURE_OPENAI_ENDPOINT is required for azure_openai provider
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:58 — ============================================================
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:59 —   e-Tappal Assist API v1.0.0
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:60 —   LLM Provider : azure_openai
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:61 —   LLM Model    : gpt-5.2-chat
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:62 —   LLM Base URL : https://syste-mmuo428a-eastus2.cognitiveservices.azure.com/
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:63 —   Tesseract    : C:\Program Files\Tesseract-OCR\tesseract.exe
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:64 —   OCR Languages: guj+eng
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:65 —   Debug Mode   : False
+2026-03-17 20:37:15 | INFO     | app.main:lifespan:66 — ============================================================
+2026-03-17 20:37:15 | INFO     | app.services.llm:build_model:29 — Initializing LLM provider: azure_openai | model: gpt-5.2-chat
+2026-03-17 20:37:16 | INFO     | app.services.llm:build_model:62 — Azure OpenAI — endpoint: https://syste-mmuo428a-eastus2.cognitiveservices.azure.com/ | deployment: gpt-5.2-chat | api_version: 2024-12-01-preview
+2026-03-17 20:37:16 | INFO     | app.main:lifespan:72 — LLM model initialized: AzureOpenAI
+2026-03-17 20:41:41 | INFO     | app.main:lifespan:78 — Shutting down e-Tappal API...

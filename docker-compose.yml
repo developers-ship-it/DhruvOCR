@@ -1,0 +1,58 @@
+# ==============================================================
+# docker-compose.yml — e-Tappal Full Stack
+# Backend API + Ollama LLM server (optional)
+# ==============================================================
+
+version: "3.9"
+
+services:
+  # ── Backend API ────────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: etappal-api
+    ports:
+      - "${PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      - TESSERACT_CMD=tesseract
+      # Override base URL to point to the ollama service within Docker network
+      - DEFAULT_LLM_BASE_URL=http://ollama:11434
+    volumes:
+      - ./temp_uploads:/app/temp_uploads
+      - ./logs:/app/logs
+    depends_on:
+      ollama:
+        condition: service_started
+    restart: unless-stopped
+    networks:
+      - etappal-net
+
+  # ── Ollama LLM Server (optional — remove if using OpenAI/Groq) ─
+  ollama:
+    image: ollama/ollama:latest
+    container_name: etappal-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    # Uncomment below for GPU support (NVIDIA)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    restart: unless-stopped
+    networks:
+      - etappal-net
+
+volumes:
+  ollama_data:
+
+networks:
+  etappal-net:
+    driver: bridge

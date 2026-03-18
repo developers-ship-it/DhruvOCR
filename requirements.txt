@@ -1,0 +1,23 @@
+# Core Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.18
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# OCR & PDF Processing
+PyMuPDF==1.25.3
+pytesseract==0.3.13
+Pillow==11.1.0
+
+# AI Orchestration
+agno==1.4.5
+openai==1.82.0
+httpx==0.28.1
+
+# Environment & Logging
+python-dotenv==1.0.1
+loguru==0.7.3
+
+# Production Server
+gunicorn==23.0.0
